@@ -36,6 +36,6 @@ For all the tables within the system, default columns will be set up to ensure p
 
 
 ## ERD
-![ERD](https://github.com/meghna-cse/beaver/assets/24985713/d8b1e861-88d8-4d90-b287-deb065ec9357)
+![ERD](https://github.com/meghna-cse/beaver/assets/24985713/98f3854f-2ae0-4959-a11c-acce6a2a7f48)
 ## Schema
 ![schema](https://github.com/meghna-cse/beaver/assets/24985713/6bbbe15f-7ec5-4db2-bda0-d96f2e798d44)
