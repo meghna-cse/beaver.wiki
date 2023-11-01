@@ -1,5 +1,3 @@
-### This project is part of our Master of Science degree in Computer Science coursework for Web Data Management course.
-
 Beaver is a comprehensive web-based platform designed to streamline the management and administration of academic programs within an educational institution or department. This system aims to enhance the overall educational experience by providing students, instructors, administrators, program coordinators, and quality assurance officers with a set of powerful tools and features to support their respective roles and responsibilities.
 
 # System Features
