@@ -1,0 +1,1 @@
+This project was created as part of our coursework for Web Data Management course for our Master of Science in Computer Science degree program.
